@@ -125,5 +125,3 @@ Words that are mapped to an `<UNK…>` symbol are marked with `*`. In the GUI th
 `results/metrics.json`, `results/confusion_matrix.csv`, and `results/gpac_tagged.csv`
 (columns `Sentence ID, Word, Predicted tag`).
 
-REPORT.md is written by hand from these results. After editing it, rebuild the Word file with
-`python src/build_report_docx.py`.
