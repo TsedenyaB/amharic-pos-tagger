@@ -1,0 +1,13 @@
+# GPAC is ~1 GB, too big for GitHub
+data/raw/GPAC.txt
+*.txt.gz.part
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Office temp files
+~$*
+.DS_Store

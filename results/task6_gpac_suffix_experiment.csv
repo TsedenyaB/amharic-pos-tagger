@@ -1,0 +1,3 @@
+system,accuracy,correct,macro_F1
+submitted HMM (UNK classes),0.7689,173,0.5788
+experiment: HMM + suffix_classes,0.7689,173,0.6362

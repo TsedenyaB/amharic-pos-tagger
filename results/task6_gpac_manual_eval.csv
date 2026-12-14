@@ -1,0 +1,2 @@
+sentences,tokens,accuracy,acc_known,acc_unknown,unknown_rate,macro_F1,weighted_F1
+25,225,0.7689,0.8938,0.6429,0.4978,0.5788,0.7544

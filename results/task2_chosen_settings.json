@@ -1,0 +1,6 @@
+{
+  "alpha": 0.01,
+  "k": 1,
+  "unk_mode": "classes",
+  "homophones": false
+}

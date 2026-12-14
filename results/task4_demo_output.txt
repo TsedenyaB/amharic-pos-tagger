@@ -1,0 +1,58 @@
+
+>>> ጠቅላይ ሚኒስትሩ ዛሬ በአዲስ አበባ ከባለሀብቶች ጋር ተወያዩ ።   (in WIC: no)
+ጠቅላይ      ADJ    
+ሚኒስትሩ     N      
+ዛሬ        ADV    
+በአዲስ      ADJP   
+አበባ       N      
+ከባለሀብቶች   NP       * <UNK-PREP>
+ጋር        PREP   
+ተወያዩ      V      
+።         PUNC   
+(* = unknown word, mapped to the <UNK> symbol shown)
+
+>>> የትምህርት ሚኒስቴር አዲስ የስርአተ ትምህርት ፖሊሲ ማዘጋጀቱን አስታወቀ ።   (in WIC: no)
+የትምህርት   NP     
+ሚኒስቴር    N      
+አዲስ      ADJ    
+የስርአተ    NP       * <UNK-YE>
+ትምህርት    N      
+ፖሊሲ      N      
+ማዘጋጀቱን   VN     
+አስታወቀ    V      
+።        PUNC   
+(* = unknown word, mapped to the <UNK> symbol shown)
+
+>>> በክልሉ የጣለው ከባድ ዝናብ በሰብል ላይ ጉዳት አደረሰ ።   (in WIC: no)
+በክልሉ   NP     
+የጣለው   NP       * <UNK-YE>
+ከባድ    ADJ    
+ዝናብ    N      
+በሰብል   NP     
+ላይ     PREP   
+ጉዳት    N      
+አደረሰ   V        * <UNK>
+።      PUNC   
+(* = unknown word, mapped to the <UNK> symbol shown)
+
+>>> ኢትዮጵያ በአትሌቲክስ ውድድር ሁለት የወርቅ ሜዳሊያ አገኘች ።   (in WIC: no)
+ኢትዮጵያ     N      
+በአትሌቲክስ   NP       * <UNK-PREP>
+ውድድር      N      
+ሁለት       NUMCR  
+የወርቅ      NP     
+ሜዳሊያ      N        * <UNK>
+አገኘች      V        * <UNK-PL>
+።         PUNC   
+(* = unknown word, mapped to the <UNK> symbol shown)
+
+>>> የስማርት ስልክ ተጠቃሚዎች ቁጥር በፍጥነት እየጨመረ ነው ።   (in WIC: no)
+የስማርት    NP       * <UNK-YE>
+ስልክ      N      
+ተጠቃሚዎች   N      
+ቁጥር      N      
+በፍጥነት    NP     
+እየጨመረ    V      
+ነው       AUX    
+።        PUNC   
+(* = unknown word, mapped to the <UNK> symbol shown)

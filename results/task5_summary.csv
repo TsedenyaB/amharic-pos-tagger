@@ -1,0 +1,3 @@
+system,accuracy,acc_known (in V),acc_unknown (-> <UNK>),acc_seen_in_train,acc_unseen_in_train,macro_F1,weighted_F1
+HMM + Viterbi,0.8432,0.8975,0.5909,0.8799,0.5885,0.5985,0.8377
+Most-frequent-tag baseline,0.8219,0.9067,0.4272,0.9003,0.2774,0.5908,0.8147

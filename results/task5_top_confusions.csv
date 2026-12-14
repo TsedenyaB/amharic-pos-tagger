@@ -1,0 +1,11 @@
+gold,predicted,count,share_of_gold_tag_%,share_of_all_errors_%
+VP,NP,231,15.07,6.95
+NP,VP,192,5.52,5.77
+VP,VREL,157,10.24,4.72
+VN,N,153,25.04,4.6
+VP,N,134,8.74,4.03
+V,N,120,9.05,3.61
+ADJ,N,115,12.94,3.46
+N,ADJ,115,1.52,3.46
+ADJP,NP,111,46.06,3.34
+NPC,NP,86,33.2,2.59
