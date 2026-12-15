@@ -6,8 +6,11 @@ Viterbi algorithm written from scratch in log space, and applied to GPAC.
 The full write-up is in [REPORT.md](REPORT.md) and, as a Word file,
 [report/final_report.docx](report/final_report.docx).
 
-Group: Teyiba Aman (UGR/7407/15), Hikma Oumer (UGR/6192/15), Entisar Elias (UGR/4241/15),
-Bethelihem Wonimneh (UGR/7686/15), Tsedenya Bazezew (UGR/9693/15).
+Group: Teyiba Aman (UGR/7407/15),
+Hikma Oumer (UGR/6192/15),
+Entisar Elias (UGR/4241/15),
+Bethelihem Wonimneh (UGR/7686/15),
+Tsedenya Bazezew (UGR/9693/15).
 
 ## Setup
 
